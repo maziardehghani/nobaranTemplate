@@ -1,0 +1,471 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2563eb;
+  --color-primary-light: #3b82f6;
+  --color-primary-dark: #1e40af;
+
+  --color-secondary: #10b981;
+
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+
+  --color-border: #e2e8f0;
+  --card-theme-color: #a78bfa;
+}
+
+/* فونت ها */
+@font-face {
+  font-family: "Vazir";
+  src: url("../fonts/Vazir.woff2") format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("../fonts/Vazir-Medium.woff2") format("woff2");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("../fonts/Vazir-Bold.woff2") format("woff2");
+  font-weight: 700;
+}
+@font-face {
+    font-family: 'IranNastaliq';
+    src: url('/fonts/IranNastaliq.woff') format('woff2'),
+         url('/fonts/IranNastaliq.woff2') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+/* اینو نمیخواد بدونی برات زوده */
+.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.open span:nth-child(2) {
+  opacity: 0;
+}
+.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+/* اینا مال هدره فوضولی نکن */
+.nav-link {
+  position: relative;
+  padding: 0 auto;
+  line-height: 1;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #1d4ed8; /* آبی پررنگ */
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s ease;
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* ===== Pagination Container ===== */
+.event-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* ===== Bullet Base ===== */
+.event-pagination .swiper-pagination-bullet {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  opacity: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Number ===== */
+.event-pagination .bullet-number {
+  position: relative;
+  z-index: 2;
+  font-family: "Vazir", sans-serif;
+  font-weight: 700;
+  color: #475569;
+}
+
+/* ===== SVG Ring ===== */
+.progress-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(-90deg);
+}
+
+/* background circle */
+.progress-ring__bg {
+  fill: none;
+  stroke: #e5e7eb;
+  stroke-width: 3;
+}
+
+/* animated circle */
+.progress-ring__circle {
+  fill: none;
+  stroke: #0d9488;
+  stroke-width: 3;
+  stroke-linecap: round;
+
+  stroke-dasharray: 106.8;
+  stroke-dashoffset: 106.8;
+
+  transition: stroke-dashoffset linear;
+}
+
+/* مربوط به پروگرس بارس دادا */
+
+.progress-circle {
+  width: 80px; /* 👈 کوچک‌تر */
+  height: 80px;
+  position: relative;
+}
+
+.progress-circle svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.progress-circle circle {
+  fill: none;
+  stroke-width: 4; /* 👈 نازک‌تر شدن حلقه */
+  stroke-linecap: round;
+}
+
+.progress-bg {
+  stroke: #e5e7eb;
+}
+
+.progress-value {
+  stroke: #0d9488;
+  stroke-dasharray: 188.4; /* محیط دایره r=30 */
+  stroke-dashoffset: 188.4;
+  transition: stroke-dashoffset 1.5s ease-out;
+}
+
+/* عدد وسط */
+.progress-circle span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Vazir", sans-serif;
+  font-size: 16px; /* 👈 کوچک‌تر */
+  font-weight: bold;
+  color: #0d9488;
+}
+
+.tab-btn {
+  padding: 6px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+}
+.tab-btn.active-tab {
+  color: #c47b0f;
+  background: #fff2d9;
+  border-bottom: 3px solid #c47b0f;
+}
+
+/* کارت‌ها */
+.slider-card {
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.news-swiper,
+.gallery-swiper,
+.events-swiper,
+.shiraz-swiper {
+  height: 45em;
+}
+.slider-card img {
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+}
+
+/* BLUR برای اسلایدهای کناری */
+.swiper-slide {
+  transition: 0.3s;
+}
+.swiper-slide:not(.swiper-slide-active) {
+  transform: scale(0.92);
+  filter: blur(1px);
+  opacity: 0.7;
+}
+
+/* فلش‌های شیشه‌ای */
+.custom-next,
+.custom-prev {
+  background: rgba(255, 255, 255, 0.9);
+  width: 45px !important;
+  height: 45px !important;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+.custom-next::after,
+.custom-prev::after {
+  font-size: 18px !important;
+  color: #444;
+}
+
+/* Pagination دایره‌ای */
+.swiper-pagination-bullet {
+  background: #e9e9e9 !important;
+  width: 14px;
+  height: 14px;
+  opacity: 1;
+}
+.swiper-pagination-bullet-active {
+  background: #008cff !important;
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* card ha */
+
+.custom-card {
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+/* افکت هور روی کل کارت */
+.custom-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* شکل تصویر بالای کارت */
+.card-image-wrapper {
+    padding: 15px;
+}
+
+.card-image-wrapper img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 40px 40px 5px 80px; /* شکل خاص تصویر طبق عکس */
+}
+
+/* بخش محتوای متنی */
+.card-body {
+    padding: 20px 30px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.card-desc {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.8;
+    text-align: justify;
+    text-align-last: center;
+}
+
+/* جداکننده ظریف */
+.card-divider {
+    height: 1px;
+    background: #eee;
+    margin: 20px 30px;
+}
+
+/* فوتر کارت شامل آمار */
+.card-footer {
+    padding: 0 20px 25px 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* بخش آمار (شکل کپسولی رنگی) */
+.stats-badge {
+    background-color: var(--card-theme-color);
+    color: #1a1a1a; /* رنگ متن آمار تیره باشد برای خوانایی */
+    padding: 12px 25px;
+    border-radius: 50px 5px 50px 50px; /* شکل نامتقارن پایین */
+    display: flex;
+    gap: 20px;
+    flex-grow: 1;
+    margin-right: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    opacity: 0.85;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.stat-value {
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+/* آیکون قلب */
+.favorite-btn {
+    color: #444;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.favorite-btn:hover {
+    color: #e11d48;
+    transform: scale(1.2);
+}
+
+/* پس‌زمینه رنگی ملایم برای کل کارت (Glow اثر) */
+.card-bg-glow {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(to top, var(--card-theme-color), transparent);
+    opacity: 0.05;
+    pointer-events: none;
+}
+
+
+
+/* استاایل های مربووط به نستعلیقه */
+
+.poem-display-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9; /* یک پس‌زمینه ملایم */
+    border-radius: 15px;
+    margin: 50px auto; /* وسط‌چین کردن بخش */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+.hemistich {
+    font-family: 'IranNastaliq', 'Vazirmatn', 'Tahoma', sans-serif; /* فونت نستعلیق، fallback برای فونت‌های استاندارد */
+    color: #333;
+    margin: 10px 0; /* فاصله بین مصرع‌ها */
+  
+    text-align: center; /* مرکز چین کردن خود مصرع‌ها */
+     /* جلوگیری از شکستن مصرع در خطوط مختلف */
+    /* انیمیشن برای نمایش شعر جدید */
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+
+
+.poem-controls {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.separator-line {
+    border: none;
+    height: 3px; /* ضخامت خط */
+    background: linear-gradient(to right, #e0c89a, #d4af37, #e0c89a); /* گرادیان طلایی رنگ */
+    width: 80%; /* عرض خط */
+    margin: 20px 0;
+    border-radius: 5px; /* کمی گرد کردن لبه‌ها */
+}
+
+.control-buttons {
+    display: flex;
+    gap: 20px; /* فاصله بین دکمه‌ها */
+    margin-top: 10px;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: #6a6a6a; /* رنگ خاکستری ملایم */
+}
+
+.control-btn svg {
+    width: 30px; /* اندازه آیکون */
+    height: 30px;
+}
+
+.control-btn:hover {
+    color: #d4af37; /* تغییر رنگ آیکون هنگام هاور */
+    transform: scale(1.1); /* کمی بزرگ‌تر شدن آیکون */
+}
+
+/* برای پنهان کردن شعر در لحظه تغییر */
+.poem-hidden {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+
+

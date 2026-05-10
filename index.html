@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nobaran City</title>
+    <link rel="stylesheet" href="https://lib.arvancloud.ir/Swiper/9.0.5/swiper-bundle.css" />
+    <link rel="stylesheet" href="https://lib.arvancloud.ir/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="./dist/output.css" />
+</head>
+
+<body class="font-vazir">
+
+    <header id="header"
+        class="fixed text-primaryDark top-6 left-1/2 -translate-x-1/2 md:w-[60%] w-[95%] md:text-base px-8 z-50 bg-white/60 backdrop-blur-md border border-border rounded-2xl md:rounded-full shadow-xl opacity-0 -translate-y-10 transition-all duration-700 mb-10">
+
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3 text-primaryDark">
+
+            <!-- منو دسکتاپ -->
+            <nav class="hidden md:flex gap-10 items-center">
+
+                <a href="#" class="nav-link hover:text-textMuted transition">صفحه اصلی</a>
+
+                <a href="#" class="nav-link hover:text-textMuted transition">درباره ما</a>
+
+                <a href="#" class="nav-link hover:text-textMuted transition">تماس باما</a>
+
+
+                <!-- <a href="#" class="nav-link hover:text-textMuted transition">EN</a> -->
+            </nav>
+
+            <!-- موبایل -->
+            <button id="menuBtn" class="md:hidden flex flex-col gap-1 py-2">
+                <span class="line w-6 h-[2px] bg-gray-700"></span>
+                <span class="line w-6 h-[2px] bg-gray-700"></span>
+                <span class="line w-6 h-[2px] bg-gray-700"></span>
+            </button>
+        </div>
+
+        <!-- منوی موبایل -->
+        <div id="mobileMenu" class="hidden flex flex-col gap-5 pb-6 pt-5 md:pt-0">
+            <!-- همه آیتم‌ها ثابت -->
+            <a href="#" class="hover:text-textMuted block transition">صفحه اصلی</a>
+            <a href="#" class="hover:text-textMuted block transition">درباره ما</a>
+            <a href="#" class="hover:text-textMuted block transition">تماس ما</a>
+
+            <!-- <a href="#" class="hover:text-textMuted transition">EN</a> -->
+        </div>
+    </header>
+
+
+
+
+    <!-- Hero section slider nobran -->
+
+    <section class="relative w-full h-full">
+
+        <div class="swiper heroSwiper w-full h-[45vh] md:h-screen">
+
+            <div id="heroSlides" class="swiper-wrapper">
+
+                <div class="swiper-slide relative">
+
+                    <img src="./images/heroSlider/1705152450347.jpg" class="w-full h-full object-cover" />
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+
+                        <div class="text-center text-white px-6">
+
+                            <h2 class="text-3xl md:text-5xl font-bold">
+                                test
+                            </h2>
+
+                            <p class="mt-4 text-lg">
+                                test
+                            </p>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="swiper-slide relative">
+
+                    <img src="./images/heroSlider/1705152450347.jpg" class="w-full h-full object-cover" />
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+
+                        <div class="text-center text-white px-6">
+
+                            <h2 class="text-3xl md:text-5xl font-bold">
+                                test
+                            </h2>
+
+                            <p class="mt-4 text-lg">
+                                test
+                            </p>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- navigation -->
+            <div class="swiper-button-next text-white"></div>
+            <div class="swiper-button-prev text-white"></div>
+
+            <!-- pagination -->
+            <div class="swiper-pagination"></div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="container mx-auto px-4 bg-bg my-10">
+        <!-- کارتها -->
+        <section class="max-w-7xl mx-auto px-4 py-8">
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+
+
+                <a href="#" class="group relative">
+
+
+                    <div
+                        class="absolute inset-0 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-br from-orange-400 to-orange-600 translate-y-1 md:translate-y-2 rotate-1 transition-all duration-300 group-hover:translate-y-2 group-hover:rotate-2 shadow-lg shadow-orange-500/30">
+                    </div>
+
+
+                    <div
+                        class="relative bg-[#FFFBF2] rounded-[1.5rem] md:rounded-[2rem] p-3 md:p-6 min-h-[90px] md:min-h-[120px] flex items-center justify-between overflow-hidden shadow-sm transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+
+                        <div class="absolute inset-0 opacity-[0.05] pointer-events-none"
+                            style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23b1722e' fill-opacity='1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 0l5 20h-10l5-20zM11 80l5-20H6l5 20zm42 0l5-20h-10l5 20zM0 11l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM0 53l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM40 40c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4z'/%3E%3C/g%3E%3C/svg%3E&quot;); background-size: 30px;">
+                        </div>
+
+
+                        <div class="relative z-10 flex-1 pr-1 md:pr-2 text-right">
+                            <h3
+                                class="text-gray-800 font-bold text-sm md:text-lg mb-0.5 md:mb-1 font-vazir leading-tight">
+                                 نقشه هوشمند </h3>
+                            <p
+                                class="text-gray-500 text-[10px] md:text-xs leading-relaxed font-vazir line-clamp-1 md:line-clamp-none">
+                                آخرین اخبار و اطلاعیه ها</p>
+                        </div>
+
+
+                        <div
+                            class="relative z-10 w-10 h-10 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center rounded-xl md:rounded-2xl bg-white/50 backdrop-blur-sm shadow-inner group-hover:scale-110 transition-transform duration-500">
+                            <svg viewBox="0 0 24 24" class="w-6 h-6 md:w-10 md:h-10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="iconGradientMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24" />
+                                        <stop offset="100%" style="stop-color:#f97316" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M19 20H5V16H19V20ZM19 14H5V10H19V14ZM19 8H5V4H19V8Z"
+                                    fill="url(#iconGradientMobile)" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </a>
+                <a href="#" class="group relative">
+
+
+                    <div
+                        class="absolute inset-0 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-br from-orange-400 to-orange-600 translate-y-1 md:translate-y-2 rotate-1 transition-all duration-300 group-hover:translate-y-2 group-hover:rotate-2 shadow-lg shadow-orange-500/30">
+                    </div>
+
+
+                    <div
+                        class="relative bg-[#FFFBF2] rounded-[1.5rem] md:rounded-[2rem] p-3 md:p-6 min-h-[90px] md:min-h-[120px] flex items-center justify-between overflow-hidden shadow-sm transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+
+                        <div class="absolute inset-0 opacity-[0.05] pointer-events-none"
+                            style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23b1722e' fill-opacity='1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 0l5 20h-10l5-20zM11 80l5-20H6l5 20zm42 0l5-20h-10l5 20zM0 11l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM0 53l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM40 40c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4z'/%3E%3C/g%3E%3C/svg%3E&quot;); background-size: 30px;">
+                        </div>
+
+
+                        <div class="relative z-10 flex-1 pr-1 md:pr-2 text-right">
+                            <h3
+                                class="text-gray-800 font-bold text-sm md:text-lg mb-0.5 md:mb-1 font-vazir leading-tight">
+                                 امور کارکنان </h3>
+                            <p
+                                class="text-gray-500 text-[10px] md:text-xs leading-relaxed font-vazir line-clamp-1 md:line-clamp-none">
+                                آخرین اخبار و اطلاعیه ها</p>
+                        </div>
+
+
+                        <div
+                            class="relative z-10 w-10 h-10 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center rounded-xl md:rounded-2xl bg-white/50 backdrop-blur-sm shadow-inner group-hover:scale-110 transition-transform duration-500">
+                            <svg viewBox="0 0 24 24" class="w-6 h-6 md:w-10 md:h-10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="iconGradientMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24" />
+                                        <stop offset="100%" style="stop-color:#f97316" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M19 20H5V16H19V20ZM19 14H5V10H19V14ZM19 8H5V4H19V8Z"
+                                    fill="url(#iconGradientMobile)" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </a>
+                <a href="#" class="group relative">
+
+
+                    <div
+                        class="absolute inset-0 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-br from-orange-400 to-orange-600 translate-y-1 md:translate-y-2 rotate-1 transition-all duration-300 group-hover:translate-y-2 group-hover:rotate-2 shadow-lg shadow-orange-500/30">
+                    </div>
+
+
+                    <div
+                        class="relative bg-[#FFFBF2] rounded-[1.5rem] md:rounded-[2rem] p-3 md:p-6 min-h-[90px] md:min-h-[120px] flex items-center justify-between overflow-hidden shadow-sm transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+
+                        <div class="absolute inset-0 opacity-[0.05] pointer-events-none"
+                            style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23b1722e' fill-opacity='1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 0l5 20h-10l5-20zM11 80l5-20H6l5 20zm42 0l5-20h-10l5 20zM0 11l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM0 53l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM40 40c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4z'/%3E%3C/g%3E%3C/svg%3E&quot;); background-size: 30px;">
+                        </div>
+
+
+                        <div class="relative z-10 flex-1 pr-1 md:pr-2 text-right">
+                            <h3
+                                class="text-gray-800 font-bold text-sm md:text-lg mb-0.5 md:mb-1 font-vazir leading-tight">
+                                 اخبار هفته پیش </h3>
+                            <p
+                                class="text-gray-500 text-[10px] md:text-xs leading-relaxed font-vazir line-clamp-1 md:line-clamp-none">
+                                آخرین اخبار و اطلاعیه ها</p>
+                        </div>
+
+
+                        <div
+                            class="relative z-10 w-10 h-10 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center rounded-xl md:rounded-2xl bg-white/50 backdrop-blur-sm shadow-inner group-hover:scale-110 transition-transform duration-500">
+                            <svg viewBox="0 0 24 24" class="w-6 h-6 md:w-10 md:h-10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="iconGradientMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24" />
+                                        <stop offset="100%" style="stop-color:#f97316" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M19 20H5V16H19V20ZM19 14H5V10H19V14ZM19 8H5V4H19V8Z"
+                                    fill="url(#iconGradientMobile)" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </a>
+     
+                <a href="#" class="group relative">
+
+
+                    <div
+                        class="absolute inset-0 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-br from-orange-400 to-orange-600 translate-y-1 md:translate-y-2 rotate-1 transition-all duration-300 group-hover:translate-y-2 group-hover:rotate-2 shadow-lg shadow-orange-500/30">
+                    </div>
+
+
+                    <div
+                        class="relative bg-[#FFFBF2] rounded-[1.5rem] md:rounded-[2rem] p-3 md:p-6 min-h-[90px] md:min-h-[120px] flex items-center justify-between overflow-hidden shadow-sm transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+
+                        <div class="absolute inset-0 opacity-[0.05] pointer-events-none"
+                            style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23b1722e' fill-opacity='1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 0l5 20h-10l5-20zM11 80l5-20H6l5 20zm42 0l5-20h-10l5 20zM0 11l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM0 53l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM40 40c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4z'/%3E%3C/g%3E%3C/svg%3E&quot;); background-size: 30px;">
+                        </div>
+
+
+                        <div class="relative z-10 flex-1 pr-1 md:pr-2 text-right">
+                            <h3
+                                class="text-gray-800 font-bold text-sm md:text-lg mb-0.5 md:mb-1 font-vazir leading-tight">
+                                 تازه های شیراز </h3>
+                            <p
+                                class="text-gray-500 text-[10px] md:text-xs leading-relaxed font-vazir line-clamp-1 md:line-clamp-none">
+                                آخرین اخبار و اطلاعیه ها</p>
+                        </div>
+
+
+                        <div
+                            class="relative z-10 w-10 h-10 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center rounded-xl md:rounded-2xl bg-white/50 backdrop-blur-sm shadow-inner group-hover:scale-110 transition-transform duration-500">
+                            <svg viewBox="0 0 24 24" class="w-6 h-6 md:w-10 md:h-10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="iconGradientMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24" />
+                                        <stop offset="100%" style="stop-color:#f97316" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M19 20H5V16H19V20ZM19 14H5V10H19V14ZM19 8H5V4H19V8Z"
+                                    fill="url(#iconGradientMobile)" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </a>
+                <a href="#" class="group relative">
+
+
+                    <div
+                        class="absolute inset-0 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-br from-orange-400 to-orange-600 translate-y-1 md:translate-y-2 rotate-1 transition-all duration-300 group-hover:translate-y-2 group-hover:rotate-2 shadow-lg shadow-orange-500/30">
+                    </div>
+
+
+                    <div
+                        class="relative bg-[#FFFBF2] rounded-[1.5rem] md:rounded-[2rem] p-3 md:p-6 min-h-[90px] md:min-h-[120px] flex items-center justify-between overflow-hidden shadow-sm transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+
+                        <div class="absolute inset-0 opacity-[0.05] pointer-events-none"
+                            style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23b1722e' fill-opacity='1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 0l5 20h-10l5-20zM11 80l5-20H6l5 20zm42 0l5-20h-10l5 20zM0 11l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM0 53l20 5v-10l-20 5zm80 0l-20 5v-10l20 5zM40 40c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4z'/%3E%3C/g%3E%3C/svg%3E&quot;); background-size: 30px;">
+                        </div>
+
+
+                        <div class="relative z-10 flex-1 pr-1 md:pr-2 text-right">
+                            <h3
+                                class="text-gray-800 font-bold text-sm md:text-lg mb-0.5 md:mb-1 font-vazir leading-tight">
+                                پایگاه اطلاع رسانی</h3>
+                            <p
+                                class="text-gray-500 text-[10px] md:text-xs leading-relaxed font-vazir line-clamp-1 md:line-clamp-none">
+                                آخرین اخبار و اطلاعیه ها</p>
+                        </div>
+
+
+                        <div
+                            class="relative z-10 w-10 h-10 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center rounded-xl md:rounded-2xl bg-white/50 backdrop-blur-sm shadow-inner group-hover:scale-110 transition-transform duration-500">
+                            <svg viewBox="0 0 24 24" class="w-6 h-6 md:w-10 md:h-10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="iconGradientMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24" />
+                                        <stop offset="100%" style="stop-color:#f97316" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M19 20H5V16H19V20ZM19 14H5V10H19V14ZM19 8H5V4H19V8Z"
+                                    fill="url(#iconGradientMobile)" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- مکان اسلایدر دوم اینجاس پسره اشتباه نکنی بعد بندازی گردن من -->
+        <section class="py-12 md:mt-24 mt-8">
+            <div class="container mx-auto px-4">
+
+
+                <h2 class="md:text-5xl text-2xl font-bold text-center text-[#dd8706] my-12 font-vazir">
+                    اطلاع رسانی و رویدادها
+                </h2>
+
+                <div class="relative max-w-7xl mx-auto">
+
+
+
+
+
+                    <div
+                        class="swiper event-swiper rounded-[2.5rem] shadow-xl overflow-hidden bg-white border-4 border-white">
+
+                        <div class="swiper-wrapper">
+
+
+                            <div class="swiper-slide">
+                                <img src="./images/slider2/ContentImages_264513.jpg" alt="event"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+
+                            <div class="swiper-slide">
+                                <img src="./images/slider2/ContentImages_264514.jpg" alt="event"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+                            <!-- اسلاید ۳ -->
+                            <div class="swiper-slide">
+                                <img src="./images/slider2/ContentImages_265129.jpg" alt="event"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <div class="swiper-pagination event-pagination !static mt-8"></div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- توضیحات و پروگرس بارها -->
+        <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+            <!-- متنته -->
+            <div>
+                <h2 class="text-3xl md:text-5xl font-vazir font-bold text-[#dd8706] mb-6">
+                    شیراز؛ نگین فرهنگ، تاریخ و طبیعت ایران
+                </h2>
+                <p class="text-gray-700 leading-8 max-w-4xl mx-auto mb-14 font-vazir">
+                    شیراز: پایتخت فرهنگ و تمدن ایران | وب‌سایت رسمی شهرداری شیراز کلانشهر شیراز، پایتخت فرهنگی ایران و مهد تمدن، شهری است که تاریخ غنی را با پویایی مدرن در هم آمیخته است. این شهر، که به عنوان یکی از مهم‌ترین قطب‌های گردشگری و اقتصادی کشور شناخته می‌شود، به میراث جهانی و هویت فرهنگی بی‌بدیل خود می‌بالد. شهرداری شیراز، ضمن خوشامدگویی به تمام بازدیدکنندگان، خود را متعهد به حفظ و معرفی این گنجینه ارزشمند می‌داند. آوازه شیراز با نام شاعران بزرگ، حافظ و سعدی، و آرامگاه‌هایشان عجین است. این شهر، افتخار میزبانی از شاهکارهای تاریخ باستان همچون تخت جمشید و پاسارگاد را دارد که به ثبت جهانی یونسکو رسیده‌اند. در قلب شهر نیز، معماری اسلامی-ایرانی در جاذبه‌هایی مانند مجموعه وکیل (بازار، مسجد و حمام)، مسجد نصیرالملک و ارگ کریم‌خانی به اوج زیبایی خود می‌رسد. شیراز همچنین به «شهر باغ‌های ایرانی» شهرت دارد و باغ ارم به عنوان نمونه‌ای برجسته از آن، در فهرست میراث جهانی یونسکو قرار دارد. این ترکیب منحصربه‌فرد از تاریخ، هنر و طبیعت، شیراز را به مقصدی فراموش‌نشدنی تبدیل کرده است.
+                </p>
+            </div>
+
+            <!-- پروگرس بارها -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8">
+
+                <!-- آیتم -->
+                <div class="flex flex-col items-center">
+                    <div class="progress-circle" data-value="92"></div>
+                    <p class="mt-4 font-vazir text-gray-800 font-semibold">روزهای پاک در سال</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="progress-circle" data-value="88.8"></div>
+                    <p class="mt-4 font-vazir text-gray-800 font-semibold">نرخ سواد</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="progress-circle" data-value="84"></div>
+                    <p class="mt-4 font-vazir text-gray-800 font-semibold">اصالت تاریخی</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="progress-circle" data-value="90"></div>
+                    <p class="mt-4 font-vazir text-gray-800 font-semibold">سرزندگی فرهنگی</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+
+
+            <div class="max-w-7xl mx-auto py-12">
+
+                <!-- TABS -->
+                <div class="grid grid-cols-2 md:grid-cols-4 justify-center gap-10 text-lg font-semibold mb-10">
+                    <button class="tab-btn active-tab border-b-2 border-orange-800" data-tab="tab1">پایگاه خبری</button>
+                    <button class="tab-btn border-b-2 border-orange-800" data-tab="tab2">گزارش تصویری</button>
+                    <button class="tab-btn border-b-2 border-orange-800" data-tab="tab3">رویدادهای شهر</button>
+                </div>
+
+                <!-- PANELS -->
+                <div class="">
+
+                    <!-- 1 -->
+                    <div class="tab-panel block" id="tab1">
+                        <div class="swiper news-swiper">
+                            <div class="swiper-wrapper" id="news-wrapper">
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="swiper-pagination news-pagination mt-8"></div>
+
+                            <div class="swiper-button-prev custom-prev"></div>
+                            <div class="swiper-button-next custom-next"></div>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="tab-panel hidden" id="tab2">
+                        <div class="swiper gallery-swiper">
+                            <div class="swiper-wrapper" id="gallery-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination gallery-pagination mt-6"></div>
+                            <div class="swiper-button-prev custom-prev"></div>
+                            <div class="swiper-button-next custom-next"></div>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="tab-panel hidden" id="tab3">
+                        <div class="swiper events-swiper">
+                            <div class="swiper-wrapper" id="events-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+
+
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination events-pagination mt-6"></div>
+                            <div class="swiper-button-prev custom-prev"></div>
+                            <div class="swiper-button-next custom-next"></div>
+                        </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="tab-panel hidden" id="tab4">
+                        <div class="swiper shiraz-swiper">
+                            <div class="swiper-wrapper" id="shiraz-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="slider-card">
+                                        <img src="./images/cards/tblShirazInfoCards_fldEtelaatShahriImg_1.jpg">
+                                        <div class="p-3 text-center text-sm">${item.title}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination shiraz-pagination mt-6"></div>
+                            <div class="swiper-button-prev custom-prev"></div>
+                            <div class="swiper-button-next custom-next"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="max-w-7xl mx-auto py-12 px-4">
+                <!-- محلی که کارت‌ها توسط جی‌اس رندر می‌شوند -->
+                <div id="cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                </div>
+            </div>
+        </section>
+
+
+    </section>
+
+
+    <!-- نوار پایین اینجاس مازی جون -->
+    <section class="w-full py-12 bg-gradient-to-b from-[#FFEDD5]/40 via-[#FEF3C7]/60 to-[#FFEDD5]/40">
+        <div class=" mx-auto px-6 flex flex-wrap justify-between items-center text-center gap-8">
+
+            <div class="flex-1 min-w-[150px]">
+                <h3 class="text-2xl font-bold text-gray-900">76%</h3>
+                <p class="text-gray-600 text-sm">شاخص امنیت</p>
+            </div>
+
+            <div class="flex-1 min-w-[150px]">
+                <h3 class="text-2xl font-bold text-gray-900">°25C</h3>
+                <p class="text-gray-600 text-sm">میانگین دمای سالانه</p>
+            </div>
+
+            <div class="flex-1 min-w-[150px]">
+                <h3 class="text-2xl font-bold text-gray-900">788Km²</h3>
+                <p class="text-gray-600 text-sm">وسعت شهر شیراز</p>
+            </div>
+
+            <div class="flex-1 min-w-[150px]">
+                <h3 class="text-2xl font-bold text-gray-900">3,456,123+</h3>
+                <p class="text-gray-600 text-sm">جمعیت شیراز</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+    <footer class="relative w-full bg-[#F8F3E9] text-[#4A4A4A] py-10 px-6 md:px-12 overflow-hidden font-[Vazir]">
+
+        <!-- تصویر پس‌زمینه معماری (باید آدرس فایل خودت رو بذاری) -->
+        <div
+            class="absolute inset-0 opacity-5 pointer-events-none bg-[url('architecture-pattern.png')] bg-center bg-no-repeat bg-cover">
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-right" dir="rtl">
+
+
+                <div>
+                    <h3 class="text-lg font-bold mb-6 border-b-2 border-[#D4AF37] inline-block pb-1">پیوندها</h3>
+                    <ul class="space-y-3 text-sm opacity-90">
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">دفتر مقام معظم رهبری</a></li>
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">پایگاه اطلاع رسانی دولت</a></li>
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">پایگاه اطلاع رسانی ریاست جمهوری</a></li>
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">سامانه ملی خدمات دولت</a></li>
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">سامانه خبری اداره کل حراست</a></li>
+                        <li><a href="#" class="hover:text-[#D4AF37] transition">سامانه ۱۱۱</a></li>
+                    </ul>
+                </div>
+
+                <!-- ستون دوم: راه‌های ارتباطی -->
+                <div class="flex flex-col items-start md:items-center">
+                    <div class="w-full">
+                        <h3 class="text-lg font-bold mb-6 border-b-2 border-[#D4AF37] inline-block pb-1">راه‌های ارتباطی
+                        </h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-center justify-start gap-3">
+                                <i class="fas fa-phone"></i> <!-- استفاده از FontAwesome یا آیکون دلخواه -->
+                                <span>۰۷۱-۳۲۲۲۶۸۵۸ - ۰۷۱-۳۲۲۲۳۶۲۴-۶</span>
+                            </div>
+                            <div class="flex items-center justify-start gap-3">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:info@shiraz.ir">info@shiraz.ir</a>
+                            </div>
+                            <div class="flex items-start justify-start gap-3">
+                                <i class="fas fa-map-marker-alt mt-1"></i>
+                                <span class="leading-6 text-left md:text-right">خیابان شهید پیشرو، خیابان راهنمایی،
+                                    ساختمان شهرداری مرکزی</span>
+                            </div>
+                            <hr class="border-gray-300 my-4">
+                            <div class="flex items-center justify-start gap-3 font-semibold">
+                                <i class="fas fa-file-alt"></i>
+                                <a href="#">بیانیه حریم خصوصی</a>
+                            </div>
+                            <div class="flex items-center justify-start gap-3 font-semibold">
+                                <i class="fas fa-file-contract"></i>
+                                <a href="#">بیانیه سطح توافق خدمات</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex flex-col items-center md:items-end gap-6">
+                    <div class="flex gap-4">
+
+                        <div class="bg-white p-2 rounded-xl shadow-sm w-20 h-20 flex items-center justify-center">
+                            <img src="./images/LS7.png" alt="amniat" class="max-h-full">
+                        </div>
+                        <div class="bg-white p-2 rounded-xl shadow-sm w-20 h-20 flex items-center justify-center">
+                            <img src="./images/endmad" alt="enemad" class="max-h-full">
+                        </div>
+                    </div>
+
+                    <div class="text-center md:text-left">
+                        <img src="images/لوگو شهرداری.png" alt="شهرداری نوبران" class="h-24 opacity-80">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- بخش پایینی -->
+            <div class="w-full h-[2px] bg-[#D4AF37] mt-12 mb-6"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6" dir="rtl">
+
+
+                <div class="text-xs text-gray-500 text-center md:text-right leading-6">
+                    <p>کلیه حقوق این سایت متعلق به شهرداری نوبران می‌باشد.</p>
+                    <p>طراحی و پشتیبانی: تراستنس</p>
+                </div>
+
+                <!-- شبکه‌های اجتماعی -->
+                <div class="flex gap-3">
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#E8DCC4] flex items-center justify-center hover:bg-[#D4AF37] transition group">
+                        <i class="fab fa-instagram text-gray-700 group-hover:text-white"></i>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#E8DCC4] flex items-center justify-center hover:bg-[#D4AF37] transition group">
+                        <i class="fab fa-telegram-plane text-gray-700 group-hover:text-white"></i>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#E8DCC4] flex items-center justify-center hover:bg-[#D4AF37] transition group">
+                        <i class="fas fa-envelope text-gray-700 group-hover:text-white"></i>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#E8DCC4] flex items-center justify-center hover:bg-[#D4AF37] transition group">
+                        <i class="fas fa-phone text-gray-700 group-hover:text-white"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://lib.arvancloud.ir/Swiper/9.0.5/swiper-bundle.min.js"></script>
+    <script src="./main.js"></script>
+
+</body>
+
+</html>
